@@ -10,8 +10,8 @@ w3 = Web3(Web3.HTTPProvider(bsc_testnet_url))
 assert w3.isConnected(), "❌ Connection failed"
 
 # Your wallet info (Testnet MetaMask)
-my_address ="0xYOUR_TESTNET_ADDRESS"
-private_key = "YOUR_PRIVATE_KEY"
+my_address ="0x21932f56A18eb92381B39814EFD3Df45E98f119f"
+private_key = "kick sentence odor seed wrong ten gun skate captain empty need receive"
 
 # Solidity ERC-20 contract
 contract_source = '''
